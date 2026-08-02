@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Класс Car - Домашнее задание</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🚗 Класс Car</h1>
+
+        <section class="section">
+            <h2>Создание автомобиля</h2>
+            <form id="carForm">
+                <div class="form-group">
+                    <label for="brand">Марка:</label>
+                    <input type="text" id="brand" name="brand" placeholder="Например: Toyota" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="model">Модель:</label>
+                    <input type="text" id="model" name="model" placeholder="Например: Camry" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mileage">Пробег (км):</label>
+                    <input type="number" id="mileage" name="mileage" placeholder="Например: 50000" min="0" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Создать автомобиль</button>
+            </form>
+        </section>
+
+        <section class="section" id="carInfo" style="display: none;">
+            <h2>Информация об автомобиле</h2>
+            <div class="car-card">
+                <div class="car-property">
+                    <span class="label">Марка:</span>
+                    <span class="value" id="displayBrand">-</span>
+                </div>
+                <div class="car-property">
+                    <span class="label">Модель:</span>
+                    <span class="value" id="displayModel">-</span>
+                </div>
+                <div class="car-property">
+                    <span class="label">Пробег:</span>
+                    <span class="value" id="displayMileage">-</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>Изменить пробег</h3>
+                <form id="mileageForm">
+                    <div class="form-group">
+                        <label for="newMileage">Новый пробег (км):</label>
+                        <input type="number" id="newMileage" name="newMileage" min="0" required>
+                    </div>
+                    <button type="submit" class="btn btn-success">Обновить пробег</button>
+                </form>
+            </div>
+
+            <div class="section">
+                <h3>Консоль</h3>
+                <div id="console" class="console"></div>
+                <button onclick="clearConsole()" class="btn btn-secondary">Очистить консоль</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
